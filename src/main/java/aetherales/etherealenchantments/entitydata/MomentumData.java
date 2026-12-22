@@ -21,7 +21,7 @@ import java.util.Optional;
 public class MomentumData {
     private static final int MAX_TIME_FOR_STREAK = 5 * 20;
     private static final int MAX_LEVEL = 5;
-    private static final double MINING_EFFICIENCY_PER_LEVEL = (1.0 / 5.0) * (0.5); // requires ~ 100 blocks to reach Eff 5
+    private static final double MINING_EFFICIENCY_PER_LEVEL = (1.0 / 5.0) * (0.25); // requires ~ 200 blocks to reach Eff 5
     public static final Identifier MOMENTUM_ATTRIBUTE = EtherealEnchantments.id("mainhand/momentum");
 
 

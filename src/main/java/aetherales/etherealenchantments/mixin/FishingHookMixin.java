@@ -25,14 +25,14 @@ public class FishingHookMixin {
     private Entity hookedIn;
 
     @Shadow @Final
-    private RandomSource syncronizedRandom;
+    private RandomSource synchronizedRandom;
 
     @Inject(method = "retrieve", at = @At(value = "INVOKE", shift = At.Shift.AFTER,  target = "Lnet/minecraft/world/entity/projectile/FishingHook;pullEntity(Lnet/minecraft/world/entity/Entity;)V"))
     private void disarmItem(ItemStack rod, CallbackInfoReturnable<Integer> cir) {
-        DisarmingImpl.impl(rod, hookedIn, syncronizedRandom);
+        DisarmingImpl.impl(rod, hookedIn, synchronizedRandom);
     }
 
-    @ModifyArg(index = 0, method = "pullEntity", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;setDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V"))
+    @ModifyArg(index = 0, method = "pullEntity", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/Entity;addDeltaMovement(Lnet/minecraft/world/phys/Vec3;)V"))
     private Vec3 modifyPullEntity(Vec3 deltaMovement) {
         return LurePullStrengthIncreaseImpl.impl(deltaMovement, lureSpeed);
     }

@@ -73,7 +73,7 @@ public class ObliterationImpl {
     }
 
     private static void sendSound(ServerPlayer player) {
-        EEUtil.sendSound(player, SoundEvents.CHAIN_BREAK, 1, 1);
+        EEUtil.sendSound(player, SoundEvents.CHAIN.breakSound().get().value(), 1, 1);
     }
 
     public static boolean obliterateItem(ItemStack item, RandomSource random) {

@@ -54,5 +54,5 @@
     "enchantment_lore.ethereal_enchantments:bane_of_poultry.description": "Compatible with: Everything\n\nInstantly kills chickens and anything riding on chickens, and causes explosions when killing chickens or mobs riding chickens.",
 
     "enchantment_lore.ethereal_enchantments:bouncy.lore": "Feather Falling was an attempt by enchanters to craft an enchantment to protect against fall damage. This was achieved in a rather conventional way, by taking the same methodology behind the designs of Protections and applying it to fall damage. Bouncy was an attempt at negating fall damage with a completely novel method—it prevents all fall damage by making the user extremely, well, bouncy.",
-    "enchantment_lore.ethereal_enchantments:bouncy.description": "Compatible with: Boots\n\nNegates all fall damage by making the user bouncy. The bounce can be suppressed by sneaking, though this also suppresses the fall damage negation. Bounce applies to all surfaces, not just tops of blocks.",
+    "enchantment_lore.ethereal_enchantments:bouncy.description": "Compatible with: Boots\n\nNegates all fall damage by making the user bouncy. The bounce can be suppressed by sneaking, though this also suppresses the fall damage negation. Bounce applies to all surfaces, not just tops of blocks."
 }

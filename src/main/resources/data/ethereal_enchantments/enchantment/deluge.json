@@ -1,0 +1,107 @@
+{
+    "anvil_cost": 4,
+    "description": {
+        "translate": "enchantment.ethereal_enchantments.delugew",
+        "fallback": "Deluge"
+    },
+    "effects": {
+        "minecraft:post_attack": [
+            {
+                "requirements": {
+                    "type": "minecraft:environment_attribute_check",
+                    "attribute": "minecraft:gameplay/water_evaporates",
+                    "value": false
+                },
+                "affected": "victim",
+                "effect": {
+                    "type": "minecraft:replace_disk",
+                    "block_state": {
+                        "id": "minecraft:water",
+                        "properties": {
+                            "level": "14"
+                        }
+                    },
+                    "offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "predicate": {
+                        "type": "minecraft:all_of",
+                        "predicates": [
+                            {
+                                "type": "minecraft:replaceable"
+                            }
+                        ]
+                    },
+                    "trigger_game_event": "minecraft:fluid_place",
+                    "radius": 3,
+                    "height": 2
+                },
+                "enchanted": "attacker"
+            }
+        ],
+        "minecraft:hit_block": [
+            {
+                "requirements": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                        {
+                            "type": "minecraft:environment_attribute_check",
+                            "attribute": "minecraft:gameplay/water_evaporates",
+                            "value": false
+                        },
+                        {
+                            "type": "minecraft:entity_properties",
+                            "entity": "this",
+                            "predicate": {
+                                "minecraft:entity_type": "minecraft:trident"
+                            }
+                        }
+                    ]
+                },
+                "affected": "victim",
+                "effect": {
+                    "type": "minecraft:replace_disk",
+                    "block_state": {
+                        "id": "minecraft:water",
+                        "properties": {
+                            "level": "1"
+                        }
+                    },
+                    "offset": [
+                        0,
+                        1,
+                        0
+                    ],
+                    "predicate": {
+                        "type": "minecraft:all_of",
+                        "predicates": [
+                            {
+                                "type": "minecraft:replaceable"
+                            }
+                        ]
+                    },
+                    "trigger_game_event": "minecraft:fluid_place",
+                    "radius": 2,
+                    "height": 1
+                },
+                "enchanted": "attacker"
+            }
+        ]
+    },
+    "max_cost": {
+        "base": 20,
+        "per_level_above_first": 20
+    },
+    "max_level": 1,
+    "min_cost": {
+        "base": 10,
+        "per_level_above_first": 15
+    },
+    "slots": [
+        "mainhand"
+    ],
+    "supported_items": "#minecraft:enchantable/trident",
+    "weight": 3
+}
