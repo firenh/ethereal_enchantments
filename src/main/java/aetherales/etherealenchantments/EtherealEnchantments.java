@@ -7,6 +7,7 @@ import aetherales.etherealenchantments.impl.EnchantmentEffectImplementations;
 import aetherales.etherealenchantments.loot.EELootTableModifications;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.minecraft.resources.Identifier;
 
 import org.slf4j.Logger;
@@ -23,7 +24,6 @@ public class EtherealEnchantments implements ModInitializer {
 		EEEnchantmentEntityEffect.init();
 		EELootTableModifications.init();
 		EnchantmentEffectImplementations.init();
-
 //		Registry.register(Registries.ENCHANTMENT_ENTITY_EFFECT_TYPE, id("transfer_status_effects"), TransferStatusEffects.CODEC);
 
 	}

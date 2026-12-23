@@ -54,7 +54,8 @@ public class DiscordImpl {
         of(MobEffects.POISON, 20 * 5, 20 * 15, 1),
         of(MobEffects.SLOWNESS, 20 * 10, 20 * 60, 2),
         of(MobEffects.WEAKNESS, 20 * 10, 20 * 40, 2),
-        of(MobEffects.WITHER, 20 * 3, 20 * 15, 1)
+        of(MobEffects.WITHER, 20 * 3, 20 * 15, 1),
+        of(MobEffects.FREEZING, 20 * 10, 20 * 30, 0)
     );
 
     private static List<DiscordEffect> listFromLevel(int level, RandomSource random) {

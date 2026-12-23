@@ -3,6 +3,8 @@
     "package": "aetherales.etherealenchantments.mixin",
     "compatibilityLevel": "JAVA_25",
     "mixins": [
+        "BowItemInvoker",
+        "BowItemMixin",
         "CrossbowItemMixin",
         "EnchantmentHelperMixin",
         "FishingHookMixin",

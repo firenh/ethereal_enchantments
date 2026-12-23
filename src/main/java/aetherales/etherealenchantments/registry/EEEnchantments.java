@@ -31,6 +31,7 @@ public class EEEnchantments {
     public static final ResourceKey<Enchantment> BOUNCY = key("bouncy");
     public static final ResourceKey<Enchantment> WARPING = key("warping");
     public static final ResourceKey<Enchantment> DISARMING = key("disarming");
+    public static final ResourceKey<Enchantment> BLITZ = key("blitz");
 
 
 
