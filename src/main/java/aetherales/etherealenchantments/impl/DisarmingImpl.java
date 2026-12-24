@@ -1,5 +1,6 @@
 package aetherales.etherealenchantments.impl;
 
+import aetherales.etherealenchantments.EtherealEnchantments;
 import aetherales.etherealenchantments.registry.EEEnchantments;
 import aetherales.etherealenchantments.util.EnchantmentUtil;
 import net.minecraft.util.Prediction;
@@ -22,7 +23,8 @@ public class DisarmingImpl {
         int disarmingLevel = EnchantmentUtil.getLevel(EEEnchantments.DISARMING.identifier(), rod.getEnchantments());
         float chance = disarmingChance(disarmingLevel);
 
-        if (random.nextFloat() > chance) return;
+        float attempt = hookedIn.getRandom().nextFloat();
+        if (attempt > chance) return;
 
         dropItemFromEntity(living);
     }

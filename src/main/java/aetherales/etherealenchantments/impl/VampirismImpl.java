@@ -21,11 +21,13 @@ public class VampirismImpl {
             && targetLiving.getHealth() <= 0
 //            && targetLiving.is(EntityTypeTags.UNDEAD)
         ) {
-            float targetMaxHealth = targetLiving.getMaxHealth();
+            float possibleHeal = targetLiving.getMaxHealth() * proportionToTransfer(enchantmentLevel);
+            float maxPossibleHeal = owner.getMaxHealth() - owner.getHealth();;
+            float toHeal = Math.min(maxPossibleHeal, possibleHeal);
 
             owner.addEffect(new MobEffectInstance(
                 MobEffects.REGENERATION,
-                regenDuration(targetMaxHealth * proportionToTransfer(enchantmentLevel)),
+                regenDuration(toHeal),
                 1
             ));
         }
@@ -36,6 +38,6 @@ public class VampirismImpl {
     }
 
     private static float proportionToTransfer(int lvl) {
-        return ((float) lvl) / 4;
+        return ((float) lvl) / 5f;
     }
 }
